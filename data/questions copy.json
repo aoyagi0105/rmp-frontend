@@ -1,0 +1,866 @@
+[
+    {
+        "id": 1,
+        "text": {
+            "ko": "나는 높은 목표를 세우고 결과로 내 능력을 증명하고 싶다.",
+            "ja": "私は高い目標を掲げ、結果で自分の能力を証明したい。",
+            "en": "I want to set high goals and prove my capability through results.",
+            "zh": "我想设立高目标，并用结果证明自己的能力。"
+        }
+    },
+    {
+        "id": 2,
+        "text": {
+            "ko": "리더 역할을 맡아 상황을 주도하는 것이 싫지 않다.",
+            "ja": "リーダーの役割を引き受け、状況を主導することは嫌いではない。",
+            "en": "I do not mind taking on a leadership role and taking charge of situations.",
+            "zh": "我不排斥担任领导角色并主导局面。"
+        }
+    },
+    {
+        "id": 3,
+        "text": {
+            "ko": "다른 사람들에게 영향력을 행사하여 상황을 변화시키는 것에서 보람을 느낀다.",
+            "ja": "他人に対して影響力を発揮し、状況を変化させることにやりがいを感じる。",
+            "en": "I find it rewarding to influence others and change situations.",
+            "zh": "我觉得通过施加影响力来改变现状很有成就感。"
+        }
+    },
+    {
+        "id": 4,
+        "text": {
+            "ko": "책임이 막중한 위치에 있을 때 더 큰 에너지가 생긴다.",
+            "ja": "責任の重い立場にある時ほど、より大きなエネルギーが湧いてくる。",
+            "en": "I feel more energized when I am in a position of heavy responsibility.",
+            "zh": "身处责任重大的岗位时，我能产生更大的能量。"
+        }
+    },
+    {
+        "id": 5,
+        "text": {
+            "ko": "어떤 집단에서든 의사결정 과정에 참여하고 싶어 한다.",
+            "ja": "どのような集団であっても、意思決定のプロセスに参加したいと思う。",
+            "en": "I want to participate in the decision-making process in any group.",
+            "zh": "无论在什么集体中，我都想参与决策过程。"
+        }
+    },
+    {
+        "id": 6,
+        "text": {
+            "ko": "나의 지도하에 프로젝트가 성공적으로 마무리될 때 가장 만족스럽다.",
+            "ja": "自分の指導の下でプロジェクトが成功裏に終わる時、最も満足感を得る。",
+            "en": "I am most satisfied when a project is successfully completed under my leadership.",
+            "zh": "当项目在我的指导下圆满结束时，我最感满足。"
+        }
+    },
+    {
+        "id": 7,
+        "text": {
+            "ko": "내 방식대로 일할 때 가장 효율이 높고 편안하다.",
+            "ja": "自分のやり方で仕事をする時が、最も効率が良く、心地よい。",
+            "en": "I am most efficient and comfortable when working in my own way.",
+            "zh": "按照自己的方式工作时，我的效率最高且最舒适。"
+        }
+    },
+    {
+        "id": 8,
+        "text": {
+            "ko": "누군가 내 일에 간섭하거나 세세하게 지시하면 집중이 깨진다.",
+            "ja": "誰かに自分の仕事に干渉されたり、細かく指示されたりすると、集中力が切れてしまう。",
+            "en": "My focus is broken when someone interferes with my work or gives detailed instructions.",
+            "zh": "如果有人干涉我的工作或进行微观管理，我的注意力就会被分散。"
+        }
+    },
+    {
+        "id": 9,
+        "text": {
+            "ko": "스스로 선택하거나 결정할 권한이 없을 때 큰 스트레스를 받는다.",
+            "ja": "自分で選択したり決定したりする権限がない時、強いストレスを感じる。",
+            "en": "I feel highly stressed when I do not have the authority to choose or decide for myself.",
+            "zh": "当我没有自主选择或决定的权力时，会感到巨大的压力。"
+        }
+    },
+    {
+        "id": 10,
+        "text": {
+            "ko": "타인에게 의존하기보다 혼자 힘으로 문제를 해결하는 것을 선호한다.",
+            "ja": "他人に依存するよりも、自分の力で問題を解決することを好む。",
+            "en": "I prefer to solve problems on my own rather than relying on others.",
+            "zh": "相比依赖他人，我更喜欢靠自己的力量解决问题。"
+        }
+    },
+    {
+        "id": 11,
+        "text": {
+            "ko": "나의 행동이 타인에 의해 통제받는 느낌이 들면 반발심이 생긴다.",
+            "ja": "自分の行動が他人にコントロールされていると感じると、反発心が生まれる。",
+            "en": "I feel resistant when I feel my actions are being controlled by others.",
+            "zh": "如果觉得自己的行为被他人控制，我会产生抵触心理。"
+        }
+    },
+    {
+        "id": 12,
+        "text": {
+            "ko": "나만의 독창적인 생활 방식과 가치관을 유지하는 것이 중요하다.",
+            "ja": "自分ならではの独自のライフスタイルや価値観を維持することが重要だ。",
+            "en": "It is important to maintain my own unique lifestyle and values.",
+            "zh": "保持自己独特的生活方式和价值观对我来说很重要。"
+        }
+    },
+    {
+        "id": 13,
+        "text": {
+            "ko": "새로운 이론이나 시스템의 원리를 이해했을 때 지적인 흥분을 느낀다.",
+            "ja": "新しい理論やシステムの原理を理解した時、知的な興奮を覚える。",
+            "en": "I feel intellectual excitement when I understand the principles of a new theory or system.",
+            "zh": "当我理解新理论或系统的原理时，会感到智力上的兴奋。"
+        }
+    },
+    {
+        "id": 14,
+        "text": {
+            "ko": "사물의 구조를 분석하거나 \"왜?\"라는 질문을 던지는 것을 좋아한다.",
+            "ja": "物事の構造を分析したり、「なぜ？」と問いかけたりすることが好きだ。",
+            "en": "I like analyzing the structure of things or asking \"Why?\".",
+            "zh": "我喜欢分析事物的结构，或提出\"为什么？\"的问题。"
+        }
+    },
+    {
+        "id": 15,
+        "text": {
+            "ko": "지적인 자극이 없는 반복적인 업무는 금방 지루해진다.",
+            "ja": "知的な刺激のない反復作業は、すぐに退屈になってしまう。",
+            "en": "Repetitive tasks lacking intellectual stimulation quickly become boring to me.",
+            "zh": "缺乏智力刺激的重复性工作很快会让我感到厌倦。"
+        }
+    },
+    {
+        "id": 16,
+        "text": {
+            "ko": "원리를 깨달아 세상이 선명해지는 느낌을 받는 것이 즐겁다.",
+            "ja": "原理を理解し、世界がクリアに見えるようになる瞬間が楽しい。",
+            "en": "I enjoy the feeling of the world becoming clearer once I grasp a principle.",
+            "zh": "弄懂原理后感觉世界变得清晰，这种感觉让我很快乐。"
+        }
+    },
+    {
+        "id": 17,
+        "text": {
+            "ko": "새로운 정보를 배우기 위해 책을 읽거나 강의를 듣는 데 시간을 아끼지 않는다.",
+            "ja": "新しい情報を学ぶために本を読んだり、講義を聴いたりすることに時間を惜しまない。",
+            "en": "I do not hesitate to spend time reading books or taking lectures to learn new information.",
+            "zh": "为了学习新信息，我不惜花时间读书或听讲座。"
+        }
+    },
+    {
+        "id": 18,
+        "text": {
+            "ko": "복잡한 문제를 논리적으로 풀어가는 과정 자체를 즐긴다.",
+            "ja": "複雑な問題を論理的に解いていくプロセスそのものが楽しい。",
+            "en": "I enjoy the process itself of logically solving complex problems.",
+            "zh": "我很享受逻辑性地解决复杂问题的过程本身。"
+        }
+    },
+    {
+        "id": 19,
+        "text": {
+            "ko": "타인에게 비판을 받거나 거절당하면 그 기억이 마음속에 오래 남아 괴롭다.",
+            "ja": "他人から批判されたり拒絶されたりすると、その記憶が心の中に長く残り、苦痛を感じる。",
+            "en": "When I am criticized or rejected by others, the memory stays with me for a long time and hurts.",
+            "zh": "被他人批评或拒绝时，那个记忆会在我心中停留很久并让我感到痛苦。"
+        }
+    },
+    {
+        "id": 20,
+        "text": {
+            "ko": "주변 사람들이 나를 어떻게 생각하는지 신경 쓰이며, 실망을 주는 상황을 두려워한다.",
+            "ja": "周囲の人々が自分をどう思っているか気になり、失望させるような状況を恐れる。",
+            "en": "I care about what people around me think of me, and I fear situations where I might disappoint them.",
+            "zh": "我很在乎周围人怎么看我，也很害怕让他们失望。"
+        }
+    },
+    {
+        "id": 21,
+        "text": {
+            "ko": "집단 내에서 원만하게 받아들여지고 긍정적인 평가를 받는 것이 활동의 원동력이다.",
+            "ja": "集団の中で円満に受け入れられ、肯定的な評価を得ることが、自分の行動の原動力だ。",
+            "en": "Being well-accepted and positively evaluated within a group is the driving force of my activities.",
+            "zh": "在集体中被温和地接纳并获得积极评价，是我行动的源动力。"
+        }
+    },
+    {
+        "id": 22,
+        "text": {
+            "ko": "누군가 나를 싫어하는 것 같은 낌새를 느끼면 심리적으로 크게 위축된다.",
+            "ja": "誰かが自分のことを嫌っているような気配を感じると、精神的に大きく萎縮してしまう。",
+            "en": "If I sense that someone dislikes me, I feel highly intimidated psychologically.",
+            "zh": "一旦察觉到有人似乎讨厌我，我会在心理上变得非常畏缩。"
+        }
+    },
+    {
+        "id": 23,
+        "text": {
+            "ko": "새로운 일을 시작할 때 주변 사람들의 응원과 격려가 있으면 훨씬 더 큰 힘을 얻는다.",
+            "ja": "新しいことを始める時、周囲の人々の応援や励ましがあると、はるかに大きな力になる。",
+            "en": "I gain much more strength when starting something new if I have the support and encouragement of those around me.",
+            "zh": "开始新工作时，如果有周围人的支持和鼓励，我会获得大得多的力量。"
+        }
+    },
+    {
+        "id": 24,
+        "text": {
+            "ko": "타인이 나를 칭찬해 줄 때 내가 살아있음을 강하게 느낀다.",
+            "ja": "他人が自分を褒めてくれる時、自分が生きている実感を強く覚える。",
+            "en": "I feel strongly alive when others praise me.",
+            "zh": "别人赞美我时，我能强烈地感受到自己活着。"
+        }
+    },
+    {
+        "id": 25,
+        "text": {
+            "ko": "계획이 없거나 예측 불가능한 상황에 놓이면 심리적으로 불안하다.",
+            "ja": "計画がなかったり、予測不可能な状況に置かれたりすると、精神的に不安になる。",
+            "en": "I feel psychologically anxious when placed in unplanned or unpredictable situations.",
+            "zh": "处于没有计划或不可预测的境地时，我会感到心理上的不安。"
+        }
+    },
+    {
+        "id": 26,
+        "text": {
+            "ko": "주변 환경이나 데이터가 일정한 규칙에 따라 정리되어야 집중이 잘 된다.",
+            "ja": "周囲の環境やデータが一定のルールに従って整理されていないと、集中しにくい。",
+            "en": "I can focus better when my surroundings or data are organized according to certain rules.",
+            "zh": "周围环境或数据必须按照一定规则整理好，我才能集中注意力。"
+        }
+    },
+    {
+        "id": 27,
+        "text": {
+            "ko": "명확한 기준이나 매뉴얼이 있는 환경에서 안정감을 느낀다.",
+            "ja": "明確な基準やマニュアルがある環境で安心感を得る。",
+            "en": "I feel a sense of stability in environments with clear standards or manuals.",
+            "zh": "在有明确标准或手册的环境中，我会感到安心。"
+        }
+    },
+    {
+        "id": 28,
+        "text": {
+            "ko": "즉흥적이거나 체계가 없는 사람과 함께 일하는 것이 힘들다.",
+            "ja": "行き当たりばったりで計画性のない人と一緒に仕事をするのが苦痛だ。",
+            "en": "It is difficult for me to work with people who are spontaneous or unstructured.",
+            "zh": "和即兴或毫无条理的人一起工作让我感到很吃力。"
+        }
+    },
+    {
+        "id": 29,
+        "text": {
+            "ko": "일을 시작하기 전, 모든 단계를 미리 구조화해두어야 마음이 놓인다.",
+            "ja": "仕事を始める前に、すべての段階をあらかじめ体系化しておかないと気が済まない。",
+            "en": "I feel at ease only when I have structured all the steps in advance before starting work.",
+            "zh": "在开始工作前，必须将所有步骤提前结构化，我才能放心。"
+        }
+    },
+    {
+        "id": 30,
+        "text": {
+            "ko": "물건이 제자리에 있지 않으면 일에 몰입하기 어렵다.",
+            "ja": "物が定位置にないと、仕事に没頭するのが難しい。",
+            "en": "It is hard for me to immerse myself in work when things are not in their proper places.",
+            "zh": "如果物品不在原位，我就很难专心工作。"
+        }
+    },
+    {
+        "id": 31,
+        "text": {
+            "ko": "통장의 잔고가 쌓이거나 자산이 늘어나는 것을 볼 때 큰 안도감을 느낀다.",
+            "ja": "口座の残高が貯まったり、資産が増えたりするのを見る時に、大きな安心感を覚える。",
+            "en": "I feel great relief when I see my bank balance accumulating or my assets increasing.",
+            "zh": "看到存折余额累积或资产增加时，我会感到极大的安心。"
+        }
+    },
+    {
+        "id": 32,
+        "text": {
+            "ko": "물건을 버리기보다 '언젠가 쓸모가 있을 것 같아' 보관해두는 편이다.",
+            "ja": "物を捨てるよりは「いつか役に立つかもしれない」と思って保管しておく方だ。",
+            "en": "I tend to keep things thinking 'they might be useful someday' rather than throwing them away.",
+            "zh": "相比扔掉东西，我倾向于因为“总有一天会派上用场”而保留它们。"
+        }
+    },
+    {
+        "id": 33,
+        "text": {
+            "ko": "돈을 쓰는 즐거움보다 미래를 위해 자원을 관리하고 아끼는 가치가 더 크다.",
+            "ja": "お金を使う楽しさよりも、将来のために資源を管理し、節約することの価値の方が大きい。",
+            "en": "The value of managing and saving resources for the future is greater to me than the pleasure of spending money.",
+            "zh": "相比花钱的乐趣，为了未来管理和节约资源的价值对我来说更大。"
+        }
+    },
+    {
+        "id": 34,
+        "text": {
+            "ko": "자원이 부족해지거나 미래에 대비하지 못한 상황에 대해 미리 걱정한다.",
+            "ja": "資源が不足したり、将来に備えられなかったりする状況について、前もって心配してしまう。",
+            "en": "I worry in advance about situations where resources might run low or where I might be unprepared for the future.",
+            "zh": "我会提前担心资源不足或未能对未来做好准备的情况。"
+        }
+    },
+    {
+        "id": 35,
+        "text": {
+            "ko": "할인 혜택이나 포인트를 꼼꼼히 챙겨서 이득을 보는 과정이 즐겁다.",
+            "ja": "割引特典やポイントを細かくチェックして、得をするプロセスが楽しい。",
+            "en": "I enjoy the process of meticulously checking discounts or points to get a benefit.",
+            "zh": "仔细收集折扣优惠或积分以获取利益的过程让我感到快乐。"
+        }
+    },
+    {
+        "id": 36,
+        "text": {
+            "ko": "내가 소유한 소중한 물건들을 보며 뿌듯함을 느낄 때가 많다.",
+            "ja": "自分が所有する大切な持ち物を見て、満ち足りた気持ちになることが多い。",
+            "en": "I often feel proud looking at the precious things I own.",
+            "zh": "看着自己拥有的珍贵物品，我经常感到满足和自豪。"
+        }
+    },
+    {
+        "id": 37,
+        "text": {
+            "ko": "약속을 어기거나 스스로 정한 원칙을 저버리면 큰 죄책감을 느낀다.",
+            "ja": "約束を破ったり、自分で決めた原則に背いたりすると、強い罪悪感を覚える。",
+            "en": "I feel great guilt if I break a promise or betray my own principles.",
+            "zh": "如果违背承诺或背弃自己定下的原则，我会感到强烈的内疚。"
+        }
+    },
+    {
+        "id": 38,
+        "text": {
+            "ko": "기분이나 상황과 관계없이 내가 맡은 일은 끝까지 책임감 있게 완수한다.",
+            "ja": "気分や状況に関係なく、自分が引き受けた仕事は最後まで責任を持ってやり遂げる。",
+            "en": "Regardless of my mood or the situation, I responsibly complete the tasks I undertake until the end.",
+            "zh": "无论心情或境况如何，我都会负责任地将手头的工作坚持完成到底。"
+        }
+    },
+    {
+        "id": 39,
+        "text": {
+            "ko": "신뢰를 잃는 것을 인생의 큰 문제로 여기며 도덕적 소신을 지키려 노력한다.",
+            "ja": "信頼を失うことを人生の重大な問題と捉え、倫理的な信念を守ろうと努める。",
+            "en": "I consider losing trust a major issue in life and strive to maintain my moral convictions.",
+            "zh": "我将失去信任视为人生的重大问题，并努力坚守自己的道德信念。"
+        }
+    },
+    {
+        "id": 40,
+        "text": {
+            "ko": "주변 사람들의 무책임한 행동이나 예의 없는 태도를 보면 화가 난다.",
+            "ja": "周囲の人々の無責任な行動や、礼儀を欠いた態度を見ると腹が立つ。",
+            "en": "I get angry when I see the irresponsible behavior or impolite attitudes of people around me.",
+            "zh": "看到周围人无责任心的行为或失礼的态度，我会感到生气。"
+        }
+    },
+    {
+        "id": 41,
+        "text": {
+            "ko": "규칙을 어기는 지름길보다 정직하고 바른 길로 가는 것을 선택한다.",
+            "ja": "規則を破る近道よりも、正直で正しい道を選ぶ。",
+            "en": "I choose to take the honest and right path over shortcuts that break rules.",
+            "zh": "相比违反规则的捷径，我选择走诚实、正确的道路。"
+        }
+    },
+    {
+        "id": 42,
+        "text": {
+            "ko": "나는 나만의 엄격한 윤리적 잣대를 가지고 행동한다.",
+            "ja": "私は自分ならではの厳格な倫理的基準を持って行動している。",
+            "en": "I act based on my own strict ethical standards.",
+            "zh": "我行事有着自己独特的严苛伦理标准。"
+        }
+    },
+    {
+        "id": 43,
+        "text": {
+            "ko": "사회적 불평등이나 불공정한 상황을 목격하면 심리적으로 매우 불편하다.",
+            "ja": "社会的な不平等や不公正な状況を目にすると、精神的に非常に不快になる。",
+            "en": "I feel very uncomfortable psychologically when I witness social inequality or unfair situations.",
+            "zh": "目睹社会不平等或不公正的状况时，我会在心理上感到非常不舒服。"
+        }
+    },
+    {
+        "id": 44,
+        "text": {
+            "ko": "나의 업무나 활동이 세상에 긍정적인 가치를 더하고 있는지 자주 고민한다.",
+            "ja": "自分の仕事や活動が、世の中に肯定的な価値をもたらしているかどうか、よく思い悩む。",
+            "en": "I often ponder whether my work or activities are adding positive value to the world.",
+            "zh": "我经常思考自己的工作或活动是否在为世界增添积极的价值。"
+        }
+    },
+    {
+        "id": 45,
+        "text": {
+            "ko": "개인의 이익이나 경제적 보상보다 사회적 정의와 공익을 실현하는 것이 더 중요하다.",
+            "ja": "個人の利益や経済的な報酬よりも、社会的正義や公的な利益を実現することの方が重要だ。",
+            "en": "Realizing social justice and public interest is more important to me than personal gain or financial reward.",
+            "zh": "实现社会正义和公共利益对我来说比个人利益或经济回报更重要。"
+        }
+    },
+    {
+        "id": 46,
+        "text": {
+            "ko": "도움이 필요한 약자를 돕거나 의미 있는 사회적 활동에 참여할 때 삶의 보람을 느낀다.",
+            "ja": "助けを必要とする弱者をサポートしたり、意義のある社会活動に参加したりする時に、人生のやりがいを感じる。",
+            "en": "I feel life is rewarding when helping the vulnerable in need or participating in meaningful social activities.",
+            "zh": "帮助需要帮助的弱者或参与有意义的社会活动时，我会感到人生的价值。"
+        }
+    },
+    {
+        "id": 47,
+        "text": {
+            "ko": "더 나은 세상을 만드는 데 기여하고 싶다는 꿈을 항상 가지고 있다.",
+            "ja": "より良い世界を作ることに貢献したいという夢を、常に持っている。",
+            "en": "I always have a dream of contributing to making a better world.",
+            "zh": "我一直怀有为创造更美好世界做出贡献的梦想。"
+        }
+    },
+    {
+        "id": 48,
+        "text": {
+            "ko": "이기적인 사람보다 다른 사람을 돕는 이타적인 사람이 되고 싶다.",
+            "ja": "利己的な人よりも、他人を助ける利他的な人でありたい。",
+            "en": "I want to be an altruistic person who helps others rather than a selfish one.",
+            "zh": "相比自私的人，我更想成为帮助他人的利他主义者。"
+        }
+    },
+    {
+        "id": 49,
+        "text": {
+            "ko": "혼자 있는 시간이 길어지면 에너지가 떨어지고 외로움을 느낀다.",
+            "ja": "一人で過ごす時間が長くなると、活力が失われ、寂しさを感じる。",
+            "en": "I feel low on energy and lonely when I spend a long time alone.",
+            "zh": "独自一人的时间变长时，我会感到精力下降并产生孤独感。"
+        }
+    },
+    {
+        "id": 50,
+        "text": {
+            "ko": "새로운 사람을 만나고 대화를 나누는 과정 자체가 즐겁고 설렌다.",
+            "ja": "新しい人と出会い、会話を交わすプロセスそのものが楽しく、わくわくする。",
+            "en": "The process itself of meeting new people and having conversations is enjoyable and exciting.",
+            "zh": "结识新朋友并进行交流的过程本身就让我感到快乐和兴奋。"
+        }
+    },
+    {
+        "id": 51,
+        "text": {
+            "ko": "스트레스가 쌓였을 때 사람들과 어울리며 대화로 푸는 편이다.",
+            "ja": "ストレスが溜まった時は、人々と集まっておしゃべりをすることで解消する方だ。",
+            "en": "When I am stressed, I tend to relieve it by hanging out and talking with people.",
+            "zh": "积累压力时，我倾向于通过与人相处和聊天来排解。"
+        }
+    },
+    {
+        "id": 52,
+        "text": {
+            "ko": "혼자 집중해서 일하는 것보다 팀원들과 활발히 소통하며 일하는 게 좋다.",
+            "ja": "一人で黙々と仕事をするよりも、チームメンバーと活発にコミュニケーションを取りながら働く方が好きだ。",
+            "en": "I prefer working while actively communicating with teammates over working alone in deep focus.",
+            "zh": "相比独自专心工作，我更喜欢与团队成员活跃沟通并共同工作。"
+        }
+    },
+    {
+        "id": 53,
+        "text": {
+            "ko": "파티나 모임 등 사람들이 많이 모이는 장소에 가는 것이 기다려진다.",
+            "ja": "パーティーや集まりなど、大勢の人が集まる場所に行くのが楽しみだ。",
+            "en": "I look forward to going to places where many people gather, such as parties or meetings.",
+            "zh": "我很期待去派对或聚会等聚集了许多人的场所。"
+        }
+    },
+    {
+        "id": 54,
+        "text": {
+            "ko": "다른 사람들과 유대감을 공유할 때 내 정체성을 확인받는 기분이 든다.",
+            "ja": "他人と連帯感を共有する時、自分のアイデンティティを確認されるような気がする。",
+            "en": "I feel my identity is validated when I share a sense of bond with others.",
+            "zh": "与他人共享纽带感时，我会有一种自我身份被肯定的感觉。"
+        }
+    },
+    {
+        "id": 55,
+        "text": {
+            "ko": "인생의 중요한 결정에서 가족의 행복과 의견이 내 선택에 큰 영향을 미친다.",
+            "ja": "人生の重要な決定において、家族の幸せや意見が自分の選択に大きな影響を与える。",
+            "en": "In important life decisions, my family's happiness and opinions have a great influence on my choices.",
+            "zh": "在人生的重大决定中，家庭的幸福和意见对我的选择有很大影响。"
+        }
+    },
+    {
+        "id": 56,
+        "text": {
+            "ko": "가족을 보호하고 부양하는 역할에서 큰 책임감과 동시에 깊은 만족을 느낀다.",
+            "ja": "家族を守り扶養する役割に大きな責任を感じると同時に、深い満足感を覚える。",
+            "en": "I feel a great sense of responsibility and at the same time deep satisfaction in the role of protecting and supporting my family.",
+            "zh": "在保护和抚养家庭的角色中，我能感到重大责任感的同时获得深切的满足感。"
+        }
+    },
+    {
+        "id": 57,
+        "text": {
+            "ko": "가족과 정서적으로 멀어지거나 관계가 소원해지는 것을 견디기 힘들다.",
+            "ja": "家族と情緒的な距離ができたり、関係が疎遠になったりすることに耐えがたい。",
+            "en": "I find it hard to bear drifting emotionally apart or becoming estranged from my family.",
+            "zh": "难以忍受与家人情感上产生距离或关系变得疏远。"
+        }
+    },
+    {
+        "id": 58,
+        "text": {
+            "ko": "바쁜 일상 중에도 가족과 함께 시간을 보내는 것을 최우선 순위에 둔다.",
+            "ja": "忙しい日々の中でも、家族と一緒に過ごす時間を最優先にする。",
+            "en": "Even in a busy daily life, I prioritize spending time with my family.",
+            "zh": "即使在忙碌的日常生活中，我也将陪伴家人放在最优先的位置。"
+        }
+    },
+    {
+        "id": 59,
+        "text": {
+            "ko": "자녀(혹은 가족 구성원)의 성장을 지켜보고 돌보는 일이 무엇보다 소중하다.",
+            "ja": "子ども（あるいは家族）の成長を見守り、世話をすることが何よりも大切だ。",
+            "en": "Watching and caring for the growth of my children (or family members) is precious above all else.",
+            "zh": "看着孩子（或家庭成员）成长并照顾他们，这比什么都珍贵。"
+        }
+    },
+    {
+        "id": 60,
+        "text": {
+            "ko": "퇴근 후 따뜻한 가족 품으로 돌아가는 것이 내 삶의 원동력이다.",
+            "ja": "仕事の後に温かい家族の元へ帰ることが、自分の人生の原動力だ。",
+            "en": "Returning to the warm embrace of my family after work is the driving force of my life.",
+            "zh": "下班后回到温暖的家庭怀抱中，是我生活的源动力。"
+        }
+    },
+    {
+        "id": 61,
+        "text": {
+            "ko": "남들이 부러워할 만한 타이틀이나 사회적 위치를 얻고 싶다.",
+            "ja": "他人から羨ましがられるような肩書きや、社会的な地位を手に入れたい。",
+            "en": "I want to obtain a title or social position that others would envy.",
+            "zh": "我想获得令人羡慕的头衔或社会地位。"
+        }
+    },
+    {
+        "id": 62,
+        "text": {
+            "ko": "타인이 나를 어떻게 평가하고 보는지에 대해 신경을 많이 쓴다.",
+            "ja": "他人が自分をどう評価し、見ているかについて、とても気にしている。",
+            "en": "I care a lot about how others evaluate and view me.",
+            "zh": "我很在乎他人如何评价我、如何看待我。"
+        }
+    },
+    {
+        "id": 63,
+        "text": {
+            "ko": "집단 내에서 존경받거나 중요한 인물로 대접받고 싶은 욕구가 있다.",
+            "ja": "集団の中で尊敬されたり、重要な人物として扱われたりしたいという欲求がある。",
+            "en": "I have a desire to be respected or treated as an important person within a group.",
+            "zh": "我渴望在集体中受到尊敬，或被当作重要人物对待。"
+        }
+    },
+    {
+        "id": 64,
+        "text": {
+            "ko": "성공한 사람으로 보일 수 있는 격식 있는 환경이나 물건을 선호한다.",
+            "ja": "成功した人物に見えるような、格式のある環境や持ち物を好む。",
+            "en": "I prefer formal environments or items that make me look like a successful person.",
+            "zh": "我更青睐能让自己看起来像成功人士的、有格调的环境或物品。"
+        }
+    },
+    {
+        "id": 65,
+        "text": {
+            "ko": "내가 속한 그룹이 사회적으로 높은 평가를 받는 곳이길 원한다.",
+            "ja": "自分が所属するグループが、社会的に高い評価を受ける場所であってほしい。",
+            "en": "I want the group I belong to to be highly evaluated socially.",
+            "zh": "我希望自己所属的团体是一个受到社会高度评价的地方。"
+        }
+    },
+    {
+        "id": 66,
+        "text": {
+            "ko": "남들보다 뛰어난 성과를 내어 특별한 대우를 받는 것을 좋아한다.",
+            "ja": "他人より優れた成果を出して、特別な待遇を受けるのが好きだ。",
+            "en": "I like receiving special treatment by achieving better results than others.",
+            "zh": "我喜欢通过取得比别人更优异的成果来获得特殊待遇。"
+        }
+    },
+    {
+        "id": 67,
+        "text": {
+            "ko": "경쟁자가 있거나 순위가 매겨지는 환경에서 업무 집중력이 올라간다.",
+            "ja": "競合相手がいたり、順位がつけられたりする環境でこそ、仕事への集中力が高まる。",
+            "en": "My concentration on work increases in environments where there are competitors or rankings.",
+            "zh": "在有竞争对手或进行排名的环境中，我的工作专注度会提高。"
+        }
+    },
+    {
+        "id": 68,
+        "text": {
+            "ko": "게임이나 일에서 지는 것을 몹시 싫어하며 승부욕이 강한 편이다.",
+            "ja": "ゲームや仕事で負けるのが大嫌いで、勝負欲が強い方だ。",
+            "en": "I hate losing in games or work, and I have a strong competitive spirit.",
+            "zh": "我非常讨厌在游戏或工作中输掉，好胜心很强。"
+        }
+    },
+    {
+        "id": 69,
+        "text": {
+            "ko": "나를 무시하거나 부당하게 대우하는 상대에게는 확실하게 대응하고 싶다.",
+            "ja": "自分を軽んじたり不当に扱ったりする相手には、毅然とした対応をしたい。",
+            "en": "I want to respond firmly to opponents who ignore or treat me unfairly.",
+            "zh": "对于无视我或不公正对待我的人，我想进行坚决的回应。"
+        }
+    },
+    {
+        "id": 70,
+        "text": {
+            "ko": "경쟁 상황이 스트레스가 되기보다는 나를 성장시키는 동력이라고 느낀다.",
+            "ja": "競争環境がストレスになるというよりは、自分を成長させるエネルギーだと感じる。",
+            "en": "Instead of being a stressor, I feel that competitive situations are a driving force for my growth.",
+            "zh": "我觉得竞争环境不是压力，而是促进我成长的动力。"
+        }
+    },
+    {
+        "id": 71,
+        "text": {
+            "ko": "누군가에게 비판을 받으면 '본때를 보여주겠다'는 의지가 강하게 생긴다.",
+            "ja": "誰かから批判されると、「見返してやる」という強い意志が湧き上がる。",
+            "en": "When I am criticized by someone, a strong will to 'show them what I've got' arises.",
+            "zh": "受到某人批评时，我会产生强烈的“要给他点颜色看看”的意志。"
+        }
+    },
+    {
+        "id": 72,
+        "text": {
+            "ko": "승리의 쾌감은 그 어떤 보상보다 나를 기쁘게 만든다.",
+            "ja": "勝利の快感は、どのような報酬よりも自分を喜ばせる。",
+            "en": "The pleasure of victory makes me happier than any other reward.",
+            "zh": "胜利的快感比任何其他回报都更让我快乐。"
+        }
+    },
+    {
+        "id": 73,
+        "text": {
+            "ko": "연인과의 깊은 정서적 교감과 친밀한 관계가 삶의 풍요로움을 결정한다.",
+            "ja": "恋人との深い精神的なつながりや親密な関係が、人生の豊かさを左右する。",
+            "en": "Deep emotional communion and an intimate relationship with a partner determine the richness of my life.",
+            "zh": "与伴侣深层的情感共鸣和亲密关系决定了人生的丰盈度。"
+        }
+    },
+    {
+        "id": 74,
+        "text": {
+            "ko": "상대방에게 사랑받고 있다는 확신이 들 때 심리적 안정감을 느낀다.",
+            "ja": "相手から愛されているという確信がある時、精神的な安定を感じる。",
+            "en": "I feel psychological stability when I am confident that I am loved by the other person.",
+            "zh": "确信自己被对方爱着时，我会感到心理上的安全感。"
+        }
+    },
+    {
+        "id": 75,
+        "text": {
+            "ko": "로맨틱한 분위기를 즐기며, 애정 표현이 부족한 관계에서는 허전함을 크게 느낀다.",
+            "ja": "ロマンチックな雰囲気を好み、愛情表現が不足している関係では強い物足りなさを感じる。",
+            "en": "I enjoy a romantic atmosphere, and I feel a great emptiness in relationships lacking expressions of affection.",
+            "zh": "我很享受浪漫的气氛，在缺乏爱意表达的关系中会感到很大的空虚。"
+        }
+    },
+    {
+        "id": 76,
+        "text": {
+            "ko": "예술적 아름다움이나 감성적인 대화를 나누는 시간을 소중히 여긴다.",
+            "ja": "芸術的な美しさや、感性豊かな対話を交わす時間を大切にしている。",
+            "en": "I value time spent sharing artistic beauty or emotional conversations.",
+            "zh": "我很珍惜分享艺术美感或进行感性对话的时间。"
+        }
+    },
+    {
+        "id": 77,
+        "text": {
+            "ko": "시각적으로 아름답거나 우아한 장소에 있을 때 감동을 받는다.",
+            "ja": "視覚的に美しかったり、優雅な場所に身を置いたりする時に感動を覚える。",
+            "en": "I am moved when I am in a visually beautiful or elegant place.",
+            "zh": "处于视觉上美丽或优雅的场所时，我会受到触动。"
+        }
+    },
+    {
+        "id": 78,
+        "text": {
+            "ko": "삶에서 사랑과 낭만적인 요소가 빠진다면 무척 공허할 것 같다.",
+            "ja": "人生から愛やロマンチックな要素が抜け落ちてしまったら、ひどく虚しく感じられるだろう。",
+            "en": "I think life would be very empty if love and romantic elements were missing.",
+            "zh": "如果生活中缺少了爱与浪漫的元素，我会觉得非常空虚。"
+        }
+    },
+    {
+        "id": 79,
+        "text": {
+            "ko": "맛있는 음식을 찾아다니고 미식을 즐기는 것이 인생의 가장 큰 즐거움 중 하나다.",
+            "ja": "美味しい店を巡り、グルメを楽しむことが人生の最大の喜びの一つだ。",
+            "en": "Seeking out delicious food and enjoying gourmet dining is one of the greatest pleasures of my life.",
+            "zh": "寻访美食并享受佳肴是我人生最大的乐趣之一。"
+        }
+    },
+    {
+        "id": 80,
+        "text": {
+            "ko": "스트레스를 받을 때 맛있는 것을 먹으며 해소하는 것이 나에게 가장 효과적이다.",
+            "ja": "ストレスを感じた時、美味しいものを食べて解消するのが自分にとって最も効果的だ。",
+            "en": "When I am stressed, eating something delicious is the most effective way for me to relieve it.",
+            "zh": "感到压力时，通过吃美味的食物来排解对我来说最有效。"
+        }
+    },
+    {
+        "id": 81,
+        "text": {
+            "ko": "새로운 식재료나 요리를 탐험하는 것에 시간과 비용을 쓰는 것이 아깝지 않다.",
+            "ja": "新しい食材や料理を開拓することに、時間やお金をかけることを惜しまない。",
+            "en": "I do not mind spending time and money on exploring new ingredients or dishes.",
+            "zh": "在探索新食材或料理上花费时间和金钱，我一点也不觉得可惜。"
+        }
+    },
+    {
+        "id": 82,
+        "text": {
+            "ko": "식사는 단순히 생존을 위한 수단이 아니라, 삶의 질을 결정하는 중요한 의식이다.",
+            "ja": "食事は単なる生存のための手段ではなく、生活の質を左右する重要な儀式だ。",
+            "en": "Eating is not just a means for survival, but an important ritual that determines the quality of life.",
+            "zh": "进食不单是生存的手段，更是决定生活质量的重要仪式。"
+        }
+    },
+    {
+        "id": 83,
+        "text": {
+            "ko": "누군가와 맛있는 음식을 함께 먹으며 소통하는 시간이 매우 기다려진다.",
+            "ja": "誰かと一緒に美味しい食事を楽しみながら語り合う時間が、とても待ち遠しい。",
+            "en": "I look forward to sharing delicious food and communicating with someone.",
+            "zh": "我非常期待与某人一起享用美食并进行交流的时光。"
+        }
+    },
+    {
+        "id": 84,
+        "text": {
+            "ko": "정성스럽게 차려진 음식을 보거나 맛볼 때 큰 행복감을 느낀다.",
+            "ja": "心を込めて作られた料理を見たり味わったりする時、大きな幸福感を覚える。",
+            "en": "I feel great happiness when looking at or tasting carefully prepared food.",
+            "zh": "看到或品尝精心准备的食物时，我会感到极大的幸福感。"
+        }
+    },
+    {
+        "id": 85,
+        "text": {
+            "ko": "정기적으로 운동을 하거나 몸을 움직이지 않으면 몸이 무겁고 답답하게 느껴진다.",
+            "ja": "定期的に運動をしたり体を動かしたりしないと、体が重くすっきりしない。",
+            "en": "If I do not exercise or move my body regularly, my body feels heavy and stuffy.",
+            "zh": "如果不定期运动或活动身体，我会觉得身体沉重、憋闷。"
+        }
+    },
+    {
+        "id": 86,
+        "text": {
+            "ko": "신체적인 한계에 도전하거나 땀을 흘리고 났을 때 정신이 맑아지는 쾌감을 즐긴다.",
+            "ja": "身体の限界に挑戦したり、汗を流したりした後の、頭が冴え渡るような快感が好きだ。",
+            "en": "I enjoy the pleasure of my mind clearing up after challenging physical limits or sweating.",
+            "zh": "我很享受在挑战身体极限或大汗淋漓后，大脑变得清醒的那种快感。"
+        }
+    },
+    {
+        "id": 87,
+        "text": {
+            "ko": "가만히 앉아 있는 정적인 일보다 육체적 에너지를 발산할 수 있는 활동적인 삶을 선호한다.",
+            "ja": "じっと座っている静的な仕事よりも、身体のエネルギーを発散できる活動的な生き方を好む。",
+            "en": "I prefer an active life where I can release physical energy over stationary, quiet work.",
+            "zh": "相比静坐的静态工作，我更偏好能够释放身体能量的活跃生活。"
+        }
+    },
+    {
+        "id": 88,
+        "text": {
+            "ko": "근육을 단련하거나 신체적 능력을 향상시키는 과정에 큰 가치를 둔다.",
+            "ja": "筋肉を鍛えたり、身体能力を向上させたりするプロセスに大きな価値を見出す。",
+            "en": "I place great value on the process of training muscles or improving physical abilities.",
+            "zh": "我非常看重锻炼肌肉或提升身体能力的过程。"
+        }
+    },
+    {
+        "id": 89,
+        "text": {
+            "ko": "야외 활동이나 스포츠를 즐기는 것이 가장 확실한 재충전 방법이다.",
+            "ja": "アウトドアやスポーツを楽しむことが、最も確実なリフレッシュ方法だ。",
+            "en": "Enjoying outdoor activities or sports is the most reliable way for me to recharge.",
+            "zh": "享受户外活动或体育运动是我最切实有效的充电方式。"
+        }
+    },
+    {
+        "id": 90,
+        "text": {
+            "ko": "몸이 건강하고 활력 있을 때 자신감이 생기고 기분도 좋아진다.",
+            "ja": "身体が健康で活力に満ちている時、自信が湧き、気分も良くなる。",
+            "en": "When my body is healthy and energetic, I gain confidence and my mood improves.",
+            "zh": "身体健康且充满活力时，我会产生自信，心情也会变好。"
+        }
+    },
+    {
+        "id": 91,
+        "text": {
+            "ko": "불확실한 미래나 위험이 예상되는 상황에 놓이면 심하게 불안하다.",
+            "ja": "不確実な未来や、リスクが想定される状況に直面すると、ひどく不安になる。",
+            "en": "I feel severely anxious when placed in situations with an uncertain future or expected risks.",
+            "zh": "面对不确定的未来或预见风险的状况时，我会感到极度焦虑。"
+        }
+    },
+    {
+        "id": 92,
+        "text": {
+            "ko": "신체적 통증이나 건강상의 변화에 대해 남들보다 민감하게 반응한다.",
+            "ja": "身体的な痛みや健康状態の変化に対して、人一倍敏感に反応してしまう。",
+            "en": "I react more sensitively than others to physical pain or health changes.",
+            "zh": "我对身体上的疼痛或健康状况的变化反应比别人更敏感。"
+        }
+    },
+    {
+        "id": 93,
+        "text": {
+            "ko": "갈등이나 다툼이 예상되는 상황을 가급적 피하거나 방어적으로 대처한다.",
+            "ja": "葛藤や衝突が予想される状況をできるだけ避けたり、防衛的に対処したりする。",
+            "en": "I try to avoid situations where conflict or arguments are expected, or react defensively.",
+            "zh": "我会尽量避免可能产生冲突或争吵的情况，或采取防御性应对。"
+        }
+    },
+    {
+        "id": 94,
+        "text": {
+            "ko": "새로운 도전보다는 안전하고 정서적 평온을 유지할 수 있는 환경이 중요하다.",
+            "ja": "新たな挑戦よりも、安全で精神的な平穏を保てる環境が大切だ。",
+            "en": "An environment where I can maintain safety and emotional peace is more important to me than new challenges.",
+            "zh": "相比新的挑战，能够保持安全和精神平静的环境对我来说更重要。"
+        }
+    },
+    {
+        "id": 95,
+        "text": {
+            "ko": "갑작스러운 변화나 모험보다는 익숙하고 안전한 일상이 지속되길 바란다.",
+            "ja": "急な変化や冒険よりも、馴染み深く安全な日常が続くことを望む。",
+            "en": "I hope for a familiar and safe daily routine to continue rather than sudden changes or adventures.",
+            "zh": "相比突如其来的变化或冒险，我更希望维持熟悉且安全的日常生活。"
+        }
+    },
+    {
+        "id": 96,
+        "text": {
+            "ko": "마음이 어지러운 상황을 극도로 싫어하며 평화로운 마음 상태를 추구한다.",
+            "ja": "心が乱される状況を極度に嫌い、穏やかな心の状態を求める。",
+            "en": "I extremely dislike situations that disturb my mind and pursue a peaceful state of mind.",
+            "zh": "我极度讨厌内心被扰乱的状况，追求平和的心境。"
+        }
+    }
+]
