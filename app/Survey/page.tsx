@@ -12,29 +12,29 @@ import {
   HStack,
   Container,
 } from "@chakra-ui/react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import questions from "@/data/questions.json";
 import answerOptions from "@/data/answer.json";
 import axios from "axios";
 import { useRouter } from "next/navigation";
+import { useLang, type Lang } from "@/lib/storage";
+
+const uiTexts = {
+  ko: { page: "페이지", completed: "완료", prev: "이전", next: "다음", submit: "제출하기", error: "제출에 실패했습니다. 잠시 후 다시 시도해 주세요." },
+  en: { page: "Page", completed: "Completed", prev: "Prev", next: "Next", submit: "Submit", error: "Submission failed. Please try again in a moment." },
+  ja: { page: "ページ", completed: "完了", prev: "前へ", next: "次へ", submit: "提出する", error: "送信に失敗しました。しばらくしてから再度お試しください。" },
+  zh: { page: "页", completed: "已完成", prev: "上一页", next: "下一页", submit: "提交", error: "提交失败，请稍后重试。" },
+};
 
 export default function Survey() {
-  type langType = keyof typeof questions[0]['text'];
-  const [lang, setLang] = useState<langType>("en");
+  const apiUrl = process.env.NEXT_PUBLIC_API_URL;
+  const [lang, setLang] = useLang();
   const [currentPage, setCurrentPage] = useState(0);
   const [userAnswers, setUserAnswers] = useState<Record<number, number>>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const savedName = sessionStorage.getItem("userName");
+  const [submitError, setSubmitError] = useState(false);
   const router = useRouter();
-
-  // 저장된 언어 로드
-  useEffect(() => {
-    const savedLang = localStorage.getItem("lang") as langType;
-
-    if (savedLang) {
-      setLang(savedLang);
-    }
-  }, []);
+  const t = uiTexts[lang];
 
   const itemsPerPage = 6;
   const totalPages = Math.ceil(questions.length / itemsPerPage);
@@ -68,18 +68,16 @@ export default function Survey() {
     }
   };
 
-  const handleLangChange = (newLang: langType) => {
-    setLang(newLang);
-    localStorage.setItem("lang", newLang);
-  };
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!isCurrentPageComplete) return;
 
     setIsSubmitting(true);
+    setSubmitError(false);
     try {
-      const response = await axios.post("http://127.0.0.1:80/api/survey", {
+      // 서버 렌더링 중에는 sessionStorage가 없으므로 제출 시점에 읽음
+      const savedName = sessionStorage.getItem("userName");
+      const response = await axios.post(apiUrl + "/api/survey", {
         answers: userAnswers,
         submittedAt: new Date().toISOString(),
         savedName,
@@ -87,11 +85,12 @@ export default function Survey() {
       if (response.status === 200) {
         sessionStorage.setItem("result", JSON.stringify(response.data.datas));
         router.push("/Result");
+      } else {
+        setSubmitError(true);
       }
     } catch (error) {
-      if (axios.isAxiosError(error)) {
-        console.error("server error : ", error);
-      }
+      console.error("server error : ", error);
+      setSubmitError(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -124,7 +123,7 @@ export default function Survey() {
               <NativeSelect.Root size="sm">
                 <NativeSelect.Field
                   value={lang}
-                  onChange={(e) => handleLangChange(e.target.value as langType)}
+                  onChange={(e) => setLang(e.target.value as Lang)}
                   fontWeight="medium"
                 >
                   <option value="ko">🇰🇷 한국어</option>
@@ -140,8 +139,8 @@ export default function Survey() {
           {/* 진행 상황 프로그레스 바 */}
           <Stack gap={1}>
             <HStack justify="space-between" fontSize="xs" color="gray.500" fontWeight="medium">
-              <Text>Page {currentPage + 1} / {totalPages}</Text>
-              <Text>{progressPercent}% Completed</Text>
+              <Text>{t.page} {currentPage + 1} / {totalPages}</Text>
+              <Text>{progressPercent}% {t.completed}</Text>
             </HStack>
             <Progress.Root value={progressPercent} size="sm" colorPalette="teal" rounded="full">
               <Progress.Track bg="gray.100">
@@ -225,6 +224,12 @@ export default function Survey() {
               );
             })}
 
+            {submitError && (
+              <Box bg="red.50" color="red.700" border="1px solid" borderColor="red.200" rounded="lg" px={4} py={3} fontSize="sm">
+                {t.error}
+              </Box>
+            )}
+
             {/* 하단 페이지 이동 및 제출 버튼 영역 */}
             <HStack justify="space-between" pt={4}>
               <Button
@@ -237,7 +242,7 @@ export default function Survey() {
                 onClick={handlePrev}
                 disabled={currentPage === 0}
               >
-                이전 (Prev)
+                {t.prev}
               </Button>
 
               {currentPage === totalPages - 1 ? (
@@ -252,7 +257,7 @@ export default function Survey() {
                   loading={isSubmitting}
                   shadow="md"
                 >
-                  제출하기 (Submit)
+                  {t.submit}
                 </Button>
               ) : (
                 <Button
@@ -264,7 +269,7 @@ export default function Survey() {
                   onClick={handleNext}
                   disabled={!isCurrentPageComplete}
                 >
-                  다음 (Next)
+                  {t.next}
                 </Button>
               )}
             </HStack>

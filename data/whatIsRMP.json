@@ -8,7 +8,9 @@
     "notice_1": "정답은 없습니다. 평소 느끼고 행동하는 모습에 가장 가까운 항목을 선택해 주세요.",
     "notice_2": "고민하기보다 깊이 생각하지 않고 자연스럽게 떠오르는 첫 느낌으로 응답할 때 가장 정확합니다.",
     "notice_3": "타인이 바라는 모습이 아닌, <strong>'진짜 나의 모습'</strong>을 기준으로 응답해 주세요.",
-    "start_btn": "테스트 시작하기"
+    "start_btn": "테스트 시작하기",
+    "name_label": "이름",
+    "name_placeholder": "이름을 입력해 주세요"
   },
   "en": {
     "title": "\"What Drives You?\"",
@@ -19,18 +21,22 @@
     "notice_1": "There are no right or wrong answers. Choose the options that best reflect how you usually feel and act.",
     "notice_2": "It's most accurate when you respond with your first instinct rather than overthinking.",
     "notice_3": "Answer based on <strong>your true self</strong>, not who others expect you to be.",
-    "start_btn": "Start Test"
+    "start_btn": "Start Test",
+    "name_label": "Name",
+    "name_placeholder": "Enter your name"
   },
   "ja": {
     "title": "「なぜ、私は動くのか？」",
     "subtitle": "何が自分を幸せにし、情熱を呼び起こすのか知っていますか？",
-    "description": "RMPテストは、あなたがいつ意欲を感じ、どんな価値観を大切にしているかを16の內的な欲求を通して探る心の地図です。\n本当に求める環境と動機を発見すれば、仕事も人間関係もより明確になります。",
+    "description": "RMPテストは、あなたがいつ意欲を感じ、どんな価値観を大切にしているかを16の内的な欲求を通して探る心の地図です。\n本当に求める環境と動機を発見すれば、仕事も人間関係もより明確になります。",
     "time": "⏱️ 所要時間：約10分（全96問）",
     "notice_title": "💡 検査前の注意事項",
     "notice_1": "正解・不正解はありません。普段の感じ方や行動に最も近いものを選択してください。",
     "notice_2": "深く考え込まず、直感で浮かんできた最初の印象で答えるのが最も正確です。",
     "notice_3": "他人が望む姿ではなく、<strong>「本当の自分の姿」</strong>を基準にお答えください。",
-    "start_btn": "テストを開始する"
+    "start_btn": "テストを開始する",
+    "name_label": "お名前",
+    "name_placeholder": "お名前を入力してください"
   },
   "zh": {
     "title": "“我为何而动？”",
@@ -38,9 +44,11 @@
     "description": "RMP测试是一张心灵地图，通过16种内在需求揭示你何时感到动力以及重视哪些价值。\n一旦发现自己真正渴望的环境和动机，工作与人际关系都会变得更加清晰。",
     "time": "⏱️ 预计用时：约10分钟（共96题）",
     "notice_title": "💡 测试前注意事项",
-    "notice_1": "没有标准答案。请选择最符合你平时感受和行为方式 are 选项。",
+    "notice_1": "没有标准答案。请选择最符合你平时感受和行为方式的选项。",
     "notice_2": "无需深思熟虑，凭直觉做出的第一反应最为准确。",
     "notice_3": "请以<strong>“真实的自我”</strong>为标准回答，而非他人期待的样子。",
-    "start_btn": "开始测试"
+    "start_btn": "开始测试",
+    "name_label": "姓名",
+    "name_placeholder": "请输入你的姓名"
   }
 }

@@ -1,38 +1,24 @@
 'use client'
 
-import { Text, Input, Field, Stack, Button, AbsoluteCenter, Box, RadioGroup, RadioCardRoot, HStack, RadioCardItem, Center, Card, Badge, Container, Heading } from "@chakra-ui/react";
-import { useEffect, useState } from "react";
+import { Text, Input, Field, Stack, Button, Box, Card, Badge, Container, Heading, NativeSelect } from "@chakra-ui/react";
 import explainRMP from "@/data/whatIsRMP.json";
-import axios from "axios";
 import { useRouter } from "next/navigation";
-import { NativeSelect } from "@chakra-ui/react"
+import { useLang, useStorageItem, type Lang } from "@/lib/storage";
 
 export default function First() {
-    type langType = keyof typeof explainRMP;
-    const [lang, setLang] = useState<langType>("en");
-    const [name, setName] = useState<string>('');
+    const [lang, setLang] = useLang();
+    const [storedName, setStoredName] = useStorageItem("session", "userName");
+    const name = storedName ?? "";
+    const isNameValid = name.trim().length > 0;
 
-    useEffect(() => {
-        const savedLang = localStorage.getItem("lang") as langType;
-        if (savedLang && explainRMP[savedLang]) {
-            setLang(savedLang);
-        }
-    }, []);
-
-    useEffect(() => {
-        if (name) {
-            sessionStorage.setItem("userName", name);
-        }
-    }, [name]);
-
-    const handleLangChange = (newLang: langType) => {
-        setLang(newLang);
-        localStorage.setItem("lang", newLang);
+    const handleNameChange = (value: string) => {
+        // 입력란을 비우면 예전 이름도 함께 지움
+        setStoredName(value ? value : null);
     };
 
     const router = useRouter();
     const handleStart = () => {
-        // 테스트 페이지로 이동 (원하는 경로로 변경 가능)
+        if (!isNameValid) return;
         router.push("/Survey");
     };
 
@@ -54,7 +40,7 @@ export default function First() {
                         <NativeSelect.Root size="sm">
                             <NativeSelect.Field
                                 value={lang}
-                                onChange={(e) => handleLangChange(e.target.value as langType)}
+                                onChange={(e) => setLang(e.target.value as Lang)}
                                 fontWeight="medium"
                             >
                                 <option value="ko">🇰🇷 한국어</option>
@@ -162,11 +148,13 @@ export default function First() {
                                     </Box>
                                     <Box display="flex" gap={2}>
                                         <Text color="teal.500" fontWeight="bold">3.</Text>
-                                        <Text
-                                            dangerouslySetInnerHTML={{
-                                                __html: explainRMP[lang].notice_3,
-                                            }}
-                                        />
+                                        <Text>
+                                            {explainRMP[lang].notice_3
+                                                .split(/<strong>(.*?)<\/strong>/)
+                                                .map((part, i) =>
+                                                    i % 2 === 1 ? <strong key={i}>{part}</strong> : part
+                                                )}
+                                        </Text>
                                     </Box>
                                 </Stack>
                             </Box>
@@ -183,16 +171,16 @@ export default function First() {
                             >
                                 <Field.Root>
                                     <Field.Label fontSize="sm" fontWeight="semibold" color="gray.700" mb={2}>
-                                        Name
+                                        {explainRMP[lang].name_label}
                                     </Field.Label>
                                     <Input
                                         size="lg"
                                         rounded="xl"
                                         bg="white"
                                         borderColor="gray.200"
-                                        placeholder="Enter your name"
+                                        placeholder={explainRMP[lang].name_placeholder}
                                         value={name}
-                                        onChange={(e) => setName(e.target.value)}
+                                        onChange={(e) => handleNameChange(e.target.value)}
                                         _placeholder={{ color: "gray.400" }}
                                         _focusVisible={{ borderColor: "teal.400", boxShadow: "0 0 0 1px var(--chakra-colors-teal-400)" }}
                                     />
@@ -213,6 +201,7 @@ export default function First() {
                                 _hover={{ transform: "translateY(-2px)", shadow: "lg" }}
                                 transition="all 0.2s"
                                 onClick={handleStart}
+                                disabled={!isNameValid}
                                 mt={2}
                             >
                                 {explainRMP[lang].start_btn}

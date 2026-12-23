@@ -185,7 +185,7 @@
             "ko": "집단 내에서 원만하게 받아들여지고 긍정적인 평가를 받는 것이 활동의 원동력이다.",
             "ja": "集団の中で円満に受け入れられ、肯定的な評価を得ることが、自分の行動の原動力だ。",
             "en": "Being well-accepted and positively evaluated within a group is the driving force of my activities.",
-            "zh": "在集体中被温和地接纳并获得积极评价，是我行动的源动力。"
+            "zh": "在集体中被顺利地接纳并获得积极评价，是我行动的源动力。"
         }
     },
     {
@@ -193,7 +193,7 @@
         "text": {
             "ko": "누군가 나를 싫어하는 것 같은 낌새를 느끼면 심리적으로 크게 위축된다.",
             "ja": "誰かが自分のことを嫌っているような気配を感じると、精神的に大きく萎縮してしまう。",
-            "en": "If I sense that someone dislikes me, I feel highly intimidated psychologically.",
+            "en": "If I sense that someone dislikes me, I feel psychologically withdrawn and discouraged.",
             "zh": "一旦察觉到有人似乎讨厌我，我会在心理上变得非常畏缩。"
         }
     },
@@ -275,7 +275,7 @@
             "ko": "통장의 잔고가 쌓이거나 자산이 늘어나는 것을 볼 때 큰 안도감을 느낀다.",
             "ja": "口座の残高が貯まったり、資産が増えたりするのを見る時に、大きな安心感を覚える。",
             "en": "I feel great relief when I see my bank balance accumulating or my assets increasing.",
-            "zh": "看到存折余额累积或资产增加时，我会感到极大的安心。"
+            "zh": "看到账户余额累积或资产增加时，我会感到极大的安心。"
         }
     },
     {
@@ -472,7 +472,7 @@
         "text": {
             "ko": "파티나 모임 등 사람들이 많이 모이는 장소에 가는 것이 기다려진다.",
             "ja": "パーティーや集まりなど、大勢の人が集まる場所に行くのが楽しみだ。",
-            "en": "I look forward to going to places where many people gather, such as parties or meetings.",
+            "en": "I look forward to going to places where many people gather, such as parties or gatherings.",
             "zh": "我很期待去派对或聚会等聚集了许多人的场所。"
         }
     },
@@ -616,7 +616,7 @@
         "text": {
             "ko": "나를 무시하거나 부당하게 대우하는 상대에게는 확실하게 대응하고 싶다.",
             "ja": "自分を軽んじたり不当に扱ったりする相手には、毅然とした対応をしたい。",
-            "en": "I want to respond firmly to opponents who ignore or treat me unfairly.",
+            "en": "I want to respond firmly to people who ignore me or treat me unfairly.",
             "zh": "对于无视我或不公正对待我的人，我想进行坚决的回应。"
         }
     },
@@ -635,7 +635,7 @@
             "ko": "누군가에게 비판을 받으면 '본때를 보여주겠다'는 의지가 강하게 생긴다.",
             "ja": "誰かから批判されると、「見返してやる」という強い意志が湧き上がる。",
             "en": "When I am criticized by someone, a strong will to 'show them what I've got' arises.",
-            "zh": "受到某人批评时，我会产生强烈的“要给他点颜色看看”的意志。"
+            "zh": "受到某人批评时，我会产生强烈的“要让他刮目相看”的意志。"
         }
     },
     {
@@ -652,7 +652,7 @@
         "text": {
             "ko": "연인과의 깊은 정서적 교감과 친밀한 관계가 삶의 풍요로움을 결정한다.",
             "ja": "恋人との深い精神的なつながりや親密な関係が、人生の豊かさを左右する。",
-            "en": "Deep emotional communion and an intimate relationship with a partner determine the richness of my life.",
+            "en": "Deep emotional connection and an intimate relationship with a partner determine the richness of my life.",
             "zh": "与伴侣深层的情感共鸣和亲密关系决定了人生的丰盈度。"
         }
     },
@@ -760,7 +760,7 @@
         "text": {
             "ko": "정기적으로 운동을 하거나 몸을 움직이지 않으면 몸이 무겁고 답답하게 느껴진다.",
             "ja": "定期的に運動をしたり体を動かしたりしないと、体が重くすっきりしない。",
-            "en": "If I do not exercise or move my body regularly, my body feels heavy and stuffy.",
+            "en": "If I do not exercise or move my body regularly, my body feels heavy and sluggish.",
             "zh": "如果不定期运动或活动身体，我会觉得身体沉重、憋闷。"
         }
     },
