@@ -1,12 +1,22 @@
-'use client'
+'use client';
 
-import { Text, Input, Field, Stack, Button, AbsoluteCenter, Box, RadioGroup, RadioCardRoot, HStack, RadioCardItem, Center } from "@chakra-ui/react";
+import {
+  Text,
+  Stack,
+  Button,
+  Box,
+  Heading,
+  NativeSelect,
+  Card,
+  Progress,
+  HStack,
+  Container,
+} from "@chakra-ui/react";
 import { useEffect, useState } from "react";
 import questions from "@/data/questions.json";
 import answerOptions from "@/data/answer.json";
 import axios from "axios";
 import { useRouter } from "next/navigation";
-import { NativeSelect } from "@chakra-ui/react"
 
 export default function Survey() {
   type langType = keyof typeof questions[0]['text'];
@@ -14,193 +24,253 @@ export default function Survey() {
   const [currentPage, setCurrentPage] = useState(0);
   const [userAnswers, setUserAnswers] = useState<Record<number, number>>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const savedName = sessionStorage.getItem("userName");
+  const router = useRouter();
 
+  // 저장된 언어 로드
   useEffect(() => {
-    const lang = localStorage.getItem("lang") as langType;
-    console.log("selected lang : ", lang);
-  }, [lang]);
+    const savedLang = localStorage.getItem("lang") as langType;
+
+    if (savedLang) {
+      setLang(savedLang);
+    }
+  }, []);
 
   const itemsPerPage = 6;
   const totalPages = Math.ceil(questions.length / itemsPerPage);
-  const router = useRouter();
 
   const currentQuestions = questions.slice(
     currentPage * itemsPerPage,
     (currentPage + 1) * itemsPerPage
   );
+
+  // 현재 페이지의 모든 문항에 응답했는지 확인
   const isCurrentPageComplete = currentQuestions.every(
     (question) => userAnswers[question.id] !== undefined
   );
 
+  // 페이지 이동 함수 (페이지 변경 시 상단으로 스크롤)
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const handleNext = () => {
     if (currentPage < totalPages - 1) {
-      setCurrentPage(currentPage + 1);
+      setCurrentPage((prev) => prev + 1);
+      scrollToTop();
     }
   };
 
   const handlePrev = () => {
     if (currentPage > 0) {
-      setCurrentPage(currentPage - 1);
+      setCurrentPage((prev) => prev - 1);
+      scrollToTop();
     }
   };
 
-  const handleSubmit = async (e: React.SubmitEvent) => {
+  const handleLangChange = (newLang: langType) => {
+    setLang(newLang);
+    localStorage.setItem("lang", newLang);
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!isCurrentPageComplete) return;
+
     setIsSubmitting(true);
     try {
-      const response = await axios.post('http://127.0.0.1:80/api/survey', {
+      const response = await axios.post("http://127.0.0.1:80/api/survey", {
         answers: userAnswers,
         submittedAt: new Date().toISOString(),
+        savedName,
       });
       if (response.status === 200) {
-        // alert("submit complete!");
-        console.log(response.data);
         sessionStorage.setItem("result", JSON.stringify(response.data.datas));
-        router.push('/Result');
+        router.push("/Result");
       }
-
     } catch (error) {
       if (axios.isAxiosError(error)) {
-        console.log("server error : ", error);
+        console.error("server error : ", error);
       }
     } finally {
       setIsSubmitting(false);
     }
-  }
+  };
+
+  // 전체 진행률 계산 (%)
+  const totalAnsweredCount = Object.keys(userAnswers).length;
+  const progressPercent = Math.round((totalAnsweredCount / questions.length) * 100);
 
   return (
-    <form
-      onSubmit={handleSubmit}
-    >
+    <Box bg="gray.50" minH="100vh" pb={16}>
+      {/* 상단 고정 헤더 & 프로그레스 바 */}
       <Box
-        bg={"bg.warning"}
-        position="relative"
-        minH="100vh"
-        display={"flex"}
-        flexDirection={"column"}
-        alignItems={"center"}
-        p={5}
+        position="sticky"
+        top={0}
+        zIndex={10}
+        bg="white"
+        borderBottom="1px solid"
+        borderColor="gray.200"
+        shadow="sm"
       >
-        <Stack
-          textAlign={"center"}
-          borderColor={"black"}
-        >
-
-          {/* 상단의 제목 */}
-          <Box>
-            <Text>
+        <Container maxW="800px" py={3} px={4}>
+          <HStack justify="space-between" align="center" mb={2}>
+            <Heading size="md" color="gray.800" fontWeight="bold">
               RMP Test
-            </Text>
-          </Box>
+            </Heading>
 
-          {/* 언어 선택 select*/}
-          <Box
-            display="flex"
-            justifyContent="flex-end"
-            w="100%"
-          >
-            <Box
-              background={"white"}
-              w={"150px"}>
-              <NativeSelect.Root>
+            {/* 언어 선택 드롭다운 */}
+            <Box w="130px">
+              <NativeSelect.Root size="sm">
                 <NativeSelect.Field
-                  onChange={(e) => {
-                    setLang(e.target.value as langType);
-                    console.log("selected lang : ", e.target.value);
-                    localStorage.setItem("lang", e.target.value as langType);
-                  }}>
-                  <option value={"en"}>english</option>
-                  <option value={"ja"}>japanese</option>
-                  <option value={"ko"}>korean</option>
-                  <option value={"zh"}>chinese</option>
+                  value={lang}
+                  onChange={(e) => handleLangChange(e.target.value as langType)}
+                  fontWeight="medium"
+                >
+                  <option value="ko">🇰🇷 한국어</option>
+                  <option value="en">🇺🇸 English</option>
+                  <option value="ja">🇯🇵 日本語</option>
+                  <option value="zh">🇨🇳 中文</option>
                 </NativeSelect.Field>
-
                 <NativeSelect.Indicator />
               </NativeSelect.Root>
             </Box>
-          </Box>
-
-
-          {/* 질문지 */}
-          <Box
-            p={5}
-            borderColor={"black"}
-            textAlign="left"
-          >
-            <Stack gap={4} >
-              {currentQuestions.map((q) => (
-                // 질문
-                <Box key={q.id}>
-                  {/* 질문 */}
-                  <Text fontSize={30}>
-                    {q.id}. {q.text[lang]}
-                  </Text>
-
-                  {/* 답변 */}
-                  <RadioGroup.Root
-                    value={userAnswers[q.id]?.toString()}
-                    onValueChange={(e) => setUserAnswers({
-                      ...userAnswers,
-                      [q.id]: Number(e.value)
-                    })}
-                  >
-                    <HStack justify={"space-between"} gap={30}>
-                      {answerOptions.map((opt) => (
-                        <RadioGroup.Item
-                          key={opt.id}
-                          value={opt.point.toString()}
-                          px={4}
-                          py={3}
-                          minW="120px"
-                          minH="56px"
-                          justifyContent="center"
-                        >
-                          <RadioGroup.ItemHiddenInput />
-                          <RadioGroup.ItemIndicator />
-                          <RadioGroup.ItemText
-                            fontSize={30}
-                          >{opt.text[lang]}</RadioGroup.ItemText>
-                        </RadioGroup.Item>
-                      ))}
-                    </HStack>
-
-                  </RadioGroup.Root>
-                </Box>
-              ))}
-
-              {/* submit button */}
-              {currentPage === totalPages - 1 ?
-                (<Center>
-                  <Button
-                    type="submit"
-                    disabled={!isCurrentPageComplete}
-                    loading={isSubmitting}
-                  >
-                    submit
-                  </Button>
-                </Center>) : <></>}
-            </Stack>
-          </Box>
-        </Stack>
-        {/* prev/next button */}
-        <Box marginTop={5} w="100%">
-          <HStack justify={"space-around"} >
-            <Button
-              type="button"
-              onClick={handlePrev}
-            >
-              prev
-            </Button>
-            <Button
-              type="button"
-              onClick={handleNext}
-              disabled={currentPage === totalPages - 1 || !isCurrentPageComplete}
-            >
-              next
-            </Button>
           </HStack>
-        </Box>
-      </Box >
-    </form>
+
+          {/* 진행 상황 프로그레스 바 */}
+          <Stack gap={1}>
+            <HStack justify="space-between" fontSize="xs" color="gray.500" fontWeight="medium">
+              <Text>Page {currentPage + 1} / {totalPages}</Text>
+              <Text>{progressPercent}% Completed</Text>
+            </HStack>
+            <Progress.Root value={progressPercent} size="sm" colorPalette="teal" rounded="full">
+              <Progress.Track bg="gray.100">
+                <Progress.Range />
+              </Progress.Track>
+            </Progress.Root>
+          </Stack>
+        </Container>
+      </Box>
+
+      {/* 메인 설문 영역 */}
+      <Container maxW="800px" pt={6} px={4}>
+        <form onSubmit={handleSubmit}>
+          <Stack gap={6}>
+            {currentQuestions.map((q) => {
+              const selectedValue = userAnswers[q.id];
+
+              return (
+                <Card.Root
+                  key={q.id}
+                  bg="white"
+                  shadow="sm"
+                  rounded="xl"
+                  border="1px solid"
+                  borderColor={selectedValue !== undefined ? "teal.200" : "gray.200"}
+                  transition="all 0.2s"
+                >
+                  <Card.Body p={{ base: 5, md: 6 }}>
+                    <Stack gap={4}>
+                      {/* 질문 번호 및 텍스트 */}
+                      <Text fontSize={{ base: "md", md: "lg" }} fontWeight="semibold" color="gray.800">
+                        <Text as="span" color="teal.600" mr={2}>
+                          Q{q.id}.
+                        </Text>
+                        {q.text[lang]}
+                      </Text>
+
+                      {/* 선택지 목록 (라디오 카드버튼 형태) */}
+                      <HStack
+                        gap={2}
+                        justify="space-between"
+                        wrap={{ base: "wrap", md: "nowrap" }}
+                      >
+                        {answerOptions.map((opt) => {
+                          const isSelected = selectedValue === opt.point;
+
+                          return (
+                            <Button
+                              key={opt.id}
+                              type="button"
+                              flex={1}
+                              minW={{ base: "45%", md: "auto" }}
+                              h="48px"
+                              variant={isSelected ? "solid" : "outline"}
+                              colorPalette={isSelected ? "teal" : "gray"}
+                              borderColor={isSelected ? "teal.500" : "gray.200"}
+                              bg={isSelected ? "teal.500" : "white"}
+                              color={isSelected ? "white" : "gray.700"}
+                              fontSize={{ base: "xs", md: "sm" }}
+                              fontWeight={isSelected ? "bold" : "normal"}
+                              rounded="lg"
+                              _hover={{
+                                bg: isSelected ? "teal.600" : "gray.50",
+                                borderColor: isSelected ? "teal.600" : "gray.300",
+                              }}
+                              onClick={() =>
+                                setUserAnswers((prev) => ({
+                                  ...prev,
+                                  [q.id]: opt.point,
+                                }))
+                              }
+                            >
+                              {opt.text[lang]}
+                            </Button>
+                          );
+                        })}
+                      </HStack>
+                    </Stack>
+                  </Card.Body>
+                </Card.Root>
+              );
+            })}
+
+            {/* 하단 페이지 이동 및 제출 버튼 영역 */}
+            <HStack justify="space-between" pt={4}>
+              <Button
+                type="button"
+                variant="outline"
+                colorPalette="gray"
+                size="lg"
+                px={8}
+                rounded="xl"
+                onClick={handlePrev}
+                disabled={currentPage === 0}
+              >
+                이전 (Prev)
+              </Button>
+
+              {currentPage === totalPages - 1 ? (
+                <Button
+                  type="submit"
+                  colorPalette="teal"
+                  size="lg"
+                  px={10}
+                  rounded="xl"
+                  fontWeight="bold"
+                  disabled={!isCurrentPageComplete}
+                  loading={isSubmitting}
+                  shadow="md"
+                >
+                  제출하기 (Submit)
+                </Button>
+              ) : (
+                <Button
+                  type="button"
+                  colorPalette="teal"
+                  size="lg"
+                  px={8}
+                  rounded="xl"
+                  onClick={handleNext}
+                  disabled={!isCurrentPageComplete}
+                >
+                  다음 (Next)
+                </Button>
+              )}
+            </HStack>
+          </Stack>
+        </form>
+      </Container>
+    </Box>
   );
 }

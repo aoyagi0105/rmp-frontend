@@ -1,8 +1,8 @@
 'use client'
-import Survey from "./Survey/page";
+import First from "./First/page";
 
 export default function Home() {
   return (
-    <Survey />
+    <First />
   );
 }

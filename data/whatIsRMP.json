@@ -1,0 +1,46 @@
+{
+  "ko": {
+    "title": "\"나는 왜 움직이는가?\"",
+    "subtitle": "무엇이 나를 행복하게 만들고, 열정을 불러일으키는지 알고 계시나요?",
+    "description": "RMP 테스트는 당신이 언제 의욕을 느끼고 어떤 가치를 중요하게 여기는지 16가지 내면의 욕구를 통해 알아보는 마음 지도입니다.\n내가 진짜 원하는 환경과 동기를 발견하고 나면, 일과 관계 모두 한층 더 명확해집니다.",
+    "time": "⏱️ 소요 시간: 약 10분 (총 96문항)",
+    "notice_title": "💡 검사 전 유의사항",
+    "notice_1": "정답은 없습니다. 평소 느끼고 행동하는 모습에 가장 가까운 항목을 선택해 주세요.",
+    "notice_2": "고민하기보다 깊이 생각하지 않고 자연스럽게 떠오르는 첫 느낌으로 응답할 때 가장 정확합니다.",
+    "notice_3": "타인이 바라는 모습이 아닌, <strong>'진짜 나의 모습'</strong>을 기준으로 응답해 주세요.",
+    "start_btn": "테스트 시작하기"
+  },
+  "en": {
+    "title": "\"What Drives You?\"",
+    "subtitle": "Do you know what makes you happy and sparks your passion?",
+    "description": "The RMP test is a map of your mind that reveals your 16 basic inner desires, showing when you feel motivated and what values matter most to you.\nOnce you discover your true motivation and ideal environment, both work and relationships become much clearer.",
+    "time": "⏱️ Estimated time: ~10 mins (96 questions)",
+    "notice_title": "💡 Before You Begin",
+    "notice_1": "There are no right or wrong answers. Choose the options that best reflect how you usually feel and act.",
+    "notice_2": "It's most accurate when you respond with your first instinct rather than overthinking.",
+    "notice_3": "Answer based on <strong>your true self</strong>, not who others expect you to be.",
+    "start_btn": "Start Test"
+  },
+  "ja": {
+    "title": "「なぜ、私は動くのか？」",
+    "subtitle": "何が自分を幸せにし、情熱を呼び起こすのか知っていますか？",
+    "description": "RMPテストは、あなたがいつ意欲を感じ、どんな価値観を大切にしているかを16の內的な欲求を通して探る心の地図です。\n本当に求める環境と動機を発見すれば、仕事も人間関係もより明確になります。",
+    "time": "⏱️ 所要時間：約10分（全96問）",
+    "notice_title": "💡 検査前の注意事項",
+    "notice_1": "正解・不正解はありません。普段の感じ方や行動に最も近いものを選択してください。",
+    "notice_2": "深く考え込まず、直感で浮かんできた最初の印象で答えるのが最も正確です。",
+    "notice_3": "他人が望む姿ではなく、<strong>「本当の自分の姿」</strong>を基準にお答えください。",
+    "start_btn": "テストを開始する"
+  },
+  "zh": {
+    "title": "“我为何而动？”",
+    "subtitle": "你知道是什么让你感到幸福并激发你的热情吗？",
+    "description": "RMP测试是一张心灵地图，通过16种内在需求揭示你何时感到动力以及重视哪些价值。\n一旦发现自己真正渴望的环境和动机，工作与人际关系都会变得更加清晰。",
+    "time": "⏱️ 预计用时：约10分钟（共96题）",
+    "notice_title": "💡 测试前注意事项",
+    "notice_1": "没有标准答案。请选择最符合你平时感受和行为方式 are 选项。",
+    "notice_2": "无需深思熟虑，凭直觉做出的第一反应最为准确。",
+    "notice_3": "请以<strong>“真实的自我”</strong>为标准回答，而非他人期待的样子。",
+    "start_btn": "开始测试"
+  }
+}
